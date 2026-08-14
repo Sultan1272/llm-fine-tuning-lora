@@ -1,0 +1,3 @@
+{"id": 1, "instruction": "What is Artificial Intelligence?", "base_model_answer": "Artificial intelligence", "fine_tuned_model_answer": "Artificial intelligence"}
+{"id": 2, "instruction": "What is the capital of Pakistan?", "base_model_answer": "sabah", "fine_tuned_model_answer": "sabah"}
+{"id": 3, "instruction": "Translate English to Urdu: Good morning", "base_model_answer": "", "fine_tuned_model_answer": ""}
